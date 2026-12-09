@@ -368,6 +368,10 @@
     grid-column: span 2;
   }
 
+  .project-card.wide {
+    grid-column: span 2;
+  }
+
   .project-card.featured:hover {
     border-color: rgba(200,184,154,0.4);
   }
@@ -679,7 +683,8 @@
   /* RESPONSIVE */
   @media (max-width: 700px) {
     .about-grid, .contact-inner { grid-template-columns: 1fr; gap: 2rem; }
-    .project-card.featured { grid-column: span 1; }
+    .project-card.featured,
+    .project-card.wide { grid-column: span 1; }
     .projects-grid { grid-template-columns: 1fr; }
     nav { padding: 1rem 1.25rem; }
     .nav-links { gap: 1.25rem; }
@@ -707,7 +712,7 @@
     <div class="hero-eyebrow">Software Developer</div>
     <h1 class="hero-name">Mulia<br><em>Sujiastuti</em><br>Wahyono</h1>
     <p class="hero-desc">
-      Building robust backend systems and clean interfaces. Currently crafting software at BRI — passionate about Go, clean architecture, and shipping things that work.
+      Building full-stack web apps end to end, from clean, responsive interfaces in Next.js to reliable APIs in Go. Currently crafting software at BRI, and passionate about clean architecture, AI-assisted development, and shipping things that work.
     </p>
     <div class="hero-links">
       <a href="#projects" class="btn btn-primary">View Projects</a>
@@ -744,7 +749,7 @@
         Currently working as a <strong>Software Developer at PT. Bank Rakyat Indonesia</strong>, where I develop and maintain the BRISPOT web application — handling everything from frontend UI with Next.js to backend services in Go.
       </p>
       <p>
-        I'm actively transitioning deeper into <strong>backend development</strong>, focusing on Go, clean architecture, and building scalable REST APIs. I enjoy the clarity of well-structured code and the satisfaction of systems that just work.
+        I enjoy owning features across the <strong>whole stack</strong>: designing the database, building REST APIs in Go with clean architecture, and crafting the UI in Next.js and TypeScript. Lately I've been growing my AI development skills, too. I enjoy the clarity of well-structured code and the satisfaction of products that just work.
       </p>
     </div>
     <div class="about-stats">
@@ -832,7 +837,7 @@
 
     <div class="project-card featured">
       <div class="project-header">
-        <span class="project-number">01 — featured</span>
+        <span class="project-number">01</span>
         <div class="project-links">
           <a href="https://github.com/gummymule/task-manager" target="_blank" class="project-link">Backend ↗</a>
           <a href="https://github.com/gummymule/task-manager-web" target="_blank" class="project-link">Frontend ↗</a>
@@ -863,6 +868,54 @@
       <div class="project-header">
         <span class="project-number">02</span>
         <div class="project-links">
+          <a href="https://marketplace-project-lake.vercel.app/" target="_blank" class="project-link">Live Demo ↗</a>
+          <a href="https://github.com/gummymule/marketplace-project" target="_blank" class="project-link">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="project-body">
+        <h3 class="project-title">Marketplace — Buy &amp; Sell Listings</h3>
+        <p class="project-desc">
+          A classifieds-style marketplace where users browse listings across categories (Vehicles, Electronics, Home Goods, and more) in grid or list view, open listing details, and create their own listings with photo uploads. Sellers connect a Stripe account to get paid, which enables "Buy Now" checkout with a 10% platform fee per sale (Stripe test mode). Built with Next.js and Supabase for the database and image storage, and deployed on Vercel.
+        </p>
+        <div class="project-tags">
+          <span class="project-tag highlight">Next.js</span>
+          <span class="project-tag highlight">Supabase</span>
+          <span class="project-tag highlight">Stripe Connect</span>
+          <span class="project-tag">PostgreSQL</span>
+          <span class="project-tag">Supabase Storage</span>
+          <span class="project-tag">Vercel</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-header">
+        <span class="project-number">03</span>
+        <div class="project-links">
+          <a href="https://my-wall-project-topaz.vercel.app/" target="_blank" class="project-link">Live Demo ↗</a>
+          <a href="https://github.com/gummymule/my-wall-project" target="_blank" class="project-link">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="project-body">
+        <h3 class="project-title">My Wall — Social Feed</h3>
+        <p class="project-desc">
+          A single-page social wall inspired by classic 2008-era Facebook. Visitors write a post (280-character limit enforced in both the UI and the database), optionally attach a photo, and share it to a feed sorted newest first. New posts from other visitors appear instantly through Supabase Realtime, images are stored in Supabase Storage, and access is controlled with Row Level Security policies. Built with Next.js and TypeScript, and deployed on Vercel.
+        </p>
+        <div class="project-tags">
+          <span class="project-tag highlight">Next.js</span>
+          <span class="project-tag highlight">TypeScript</span>
+          <span class="project-tag highlight">Supabase Realtime</span>
+          <span class="project-tag">Supabase Storage</span>
+          <span class="project-tag">Row Level Security</span>
+          <span class="project-tag">Vercel</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-header">
+        <span class="project-number">04</span>
+        <div class="project-links">
           <a href="https://github.com/gummymule/reading-list" target="_blank" class="project-link">Frontend ↗</a>
           <a href="https://github.com/gummymule/reading-list-api" target="_blank" class="project-link">Backend ↗</a>
         </div>
@@ -889,7 +942,7 @@
 
     <div class="project-card">
       <div class="project-header">
-        <span class="project-number">03</span>
+        <span class="project-number">05</span>
         <div class="project-links">
           <a href="https://github.com/gummymule/erp-project-with-go" target="_blank" class="project-link">GitHub ↗</a>
         </div>
@@ -909,9 +962,9 @@
       </div>
     </div>
 
-    <div class="project-card">
+    <div class="project-card wide">
       <div class="project-header">
-        <span class="project-number">04</span>
+        <span class="project-number">06</span>
         <div class="project-links">
           <a href="https://github.com/gummymule/note-taking-app-frontend" target="_blank" class="project-link">Frontend ↗</a>
           <a href="https://github.com/gummymule/note-taking-app-backend" target="_blank" class="project-link">Backend ↗</a>
@@ -964,27 +1017,8 @@
 
     <div class="exp-item">
       <div class="exp-meta">
-        <span class="exp-company">BLKP Group</span>
-        <span class="exp-period">Aug 2023 — Feb 2024</span>
-      </div>
-      <div class="exp-role">Full Stack Developer</div>
-      <p class="exp-desc">
-        Created and maintained database schemas ensuring data integrity for the Jasper ERP system. Conducted thorough testing, identifying and fixing bugs and performance issues to ensure a reliable user experience.
-      </p>
-      <div class="exp-tech">
-        <span class="tech-pill">Vue.js</span>
-        <span class="tech-pill">JavaScript</span>
-        <span class="tech-pill">PHP</span>
-        <span class="tech-pill">Laravel</span>
-        <span class="tech-pill">MySQL</span>
-        <span class="tech-pill">Git</span>
-      </div>
-    </div>
-
-    <div class="exp-item">
-      <div class="exp-meta">
         <span class="exp-company">Wistkey</span>
-        <span class="exp-period">Mar 2023 — Aug 2023</span>
+        <span class="exp-period">Mar 2023 — Feb 2024</span>
       </div>
       <div class="exp-role">Software Developer</div>
       <p class="exp-desc">
@@ -1011,7 +1045,7 @@
   <div class="contact-inner fade-up">
     <div class="contact-text">
       <p>
-        I'm currently open to new backend engineering opportunities — especially roles involving Go, distributed systems, or fintech.
+        I'm currently looking for a <strong>remote Full Stack Developer</strong> role. I'm also excited to keep growing my skills in AI development and to bring them into the products I build.
       </p>
       <p>
         Whether you want to talk about a project, a job opportunity, or just say hi — my inbox is always open.

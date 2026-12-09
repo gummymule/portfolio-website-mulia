@@ -71,6 +71,19 @@ Full-stack Kanban board application built with:
 - JWT Authentication
 - Docker
 
+### Marketplace — Buy & Sell Listings
+Classifieds-style marketplace with category browsing, listing creation with photo uploads, and Stripe seller payouts (10% platform fee, test mode). Built with:
+- Next.js
+- Supabase (PostgreSQL + Storage)
+- Stripe Connect
+- Deployed on Vercel — [live demo](https://marketplace-project-lake.vercel.app/)
+
+### My Wall — Social Feed
+Single-page social wall inspired by classic 2008-era Facebook: post messages (280-char limit) with optional photos to a live feed. Built with:
+- Next.js, TypeScript
+- Supabase (Realtime, Storage, Row Level Security)
+- Deployed on Vercel — [live demo](https://my-wall-project-topaz.vercel.app/)
+
 ### Reading List — Personal Book Tracker
 Personal book tracking app with shelves, progress tracking, yearly reading goal, search, and sorting. Built with:
 - Go (net/http) with SQLite persistence
